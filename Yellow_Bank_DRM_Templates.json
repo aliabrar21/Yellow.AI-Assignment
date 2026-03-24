@@ -1,0 +1,71 @@
+{
+  "description": "Dynamic Rich Media (DRM) UI Templates for Yellow Bank Gen AI Agent",
+  "templates": {
+    "workflow_A_loan_accounts_carousel": {
+      "message_type": "carousel",
+      "text": "Here are your active loan accounts. Please select one to view details:",
+      "cards": [
+        {
+          "title": "🏠 Home Loan",
+          "description": "Account: XXXX-3210\nTenure: 240 months",
+          "image": "https://yellowbank.sample/assets/home-loan.png",
+          "actions": [
+            {
+              "title": "Select",
+              "actionType": "postback",
+              "postbackData": "LA9876543210"
+            }
+          ]
+        },
+        {
+          "title": "💳 Personal Loan",
+          "description": "Account: XXXX-7890\nTenure: 36 months",
+          "image": "https://yellowbank.sample/assets/personal-loan.png",
+          "actions": [
+            {
+              "title": "Select",
+              "actionType": "postback",
+              "postbackData": "LA1234567890"
+            }
+          ]
+        }
+      ]
+    },
+    "workflow_B_loan_details_card": {
+      "message_type": "card",
+      "text": "Here are the details for your selected loan account:",
+      "title": "📊 Loan Overview",
+      "description": "Pending Principal: ₹4,500,000\nPending Interest: ₹120,000\n\nTenure: 240 months\nInterest Rate: 8.5%\nNominee: Jane Doe",
+      "actions": [
+        {
+          "title": "Rate our chat ⭐",
+          "actionType": "quick_reply",
+          "postbackData": "TRIGGER_CSAT_FLOW"
+        },
+        {
+          "title": "Main Menu 🏠",
+          "actionType": "quick_reply",
+          "postbackData": "TRIGGER_MAIN_MENU"
+        }
+      ]
+    },
+    "workflow_CSAT_quick_replies": {
+      "message_type": "quick_replies",
+      "text": "How was your experience talking with me today?",
+      "options": [
+        {
+          "title": "Good 😃",
+          "postbackData": "CSAT_GOOD"
+        },
+        {
+          "title": "Average 😐",
+          "postbackData": "CSAT_AVERAGE"
+        },
+        {
+          "title": "Bad 😞",
+          "postbackData": "CSAT_BAD"
+        }
+      ]
+    }
+  }
+}

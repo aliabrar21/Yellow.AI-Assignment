@@ -1,0 +1,12 @@
+{
+  "name": "yellow-bank-genai-middleware",
+  "version": "1.0.0",
+  "description": "API Middleware for Yellow Bank Gen AI Agent showing token optimization projection",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
